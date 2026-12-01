@@ -80,3 +80,8 @@ python3 tools/gen_catalog.py     # regenerates notes/CATALOG.md
 
 Every theorem is fully proved, with no `sorry`, and depends only on Lean's standard axioms
 (`propext`, `Quot.sound`, `Classical.choice`). The catalog generator fails on any other axiom.
+
+## License
+
+Copyright © 2026 Jeff Shrager and The CogLean Consortium. Licensed under the
+[Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE.md).
